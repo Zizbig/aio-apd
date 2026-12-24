@@ -1,27 +1,14 @@
-# --- Telegram & Bot Frameworks ---
-wzgram>=3.0.23
-git+https://github.com/rjriajul/WarpCrypto
-
-# --- Asynchronous & Networking ---
-aiohttp>=3.9.5
-uvloop
-
-# --- Database & Utilities ---
-motor>=3.6.0
-hachoir
-sqlalchemy>=2.0.44
-aiosqlite>=0.21.0
-
-# --- RSS Bot & Services ---
-seedrcc>=2.1.2
-structlog>=25.5.0
-pydantic>=2.12.5
-pydantic-settings>=2.12.0
-
-# --- Backend ---
-python-dotenv>=1.2.1
-jinja2
-aiofiles
-beautifulsoup4>=4.12.0
-seleniumbase>=4.20.0
-
+# wzgram 3.1+ uses warpcrypto instead of tgcrypto and python-socks[asyncio] instead of pysocks
+wzgram>=3.1.7,<4.0.0
+warpcrypto>=2.0.8
+aiosqlite==0.22.1
+python-socks[asyncio]>=2.4.0
+motor>=3.3.0
+aria2p>=0.11.3
+Pillow>=10.3.0
+aiohttp>=3.13.5
+certifi>=2025.10.05
+psutil>=5.9.8
+speedtest-cli
+natsort
+telegraph
